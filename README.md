@@ -4,7 +4,7 @@ Play 21 of [Beyond All Reason](https://www.beyondallreason.info/)'s single-playe
 
 ## Download
 
-**[Download for Windows](../../releases/latest/download/bar-lan-scenarios-windows.zip)**: nothing else to install. Every player needs the same version.
+**[Download for Windows](../../releases/latest/download/bar-sp-to-mp-scenarios-windows.zip)**: nothing else to install. Every player needs the same version.
 
 ## Start
 
